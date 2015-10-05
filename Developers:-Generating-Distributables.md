@@ -5,7 +5,7 @@
 
 Example:
 ```
-$ macdeployqt release/vchar64.app -dmg`
+$ macdeployqt release/vchar64.app -dmg
 ```
 
 ## How to generate a Windows Zip file
