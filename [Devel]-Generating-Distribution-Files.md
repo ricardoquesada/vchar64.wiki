@@ -1,6 +1,16 @@
+## How generate a release build
+
+```
+$ mkdir build
+$ cd build
+$ qmake ..
+$ make -j8 release
+```
+
 ## How to generate a Mac DMG
 
-- Compile VChar64 in RELEASE mode
+After generating a release build do:
+
 - run `macdeployqt vchar64.app -dmg -codesign=identity`
 
 Example:
@@ -10,7 +20,8 @@ $ macdeployqt vchar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"
 
 ## How to generate a Windows Zip file
 
-- Compile VChar64 in RELEASE mode using MinGW 32-bit
+After generating a release build do:
+
 - run `windeployqt release/vchar64.exe --no-translations --no-quick-import`
 - copy `~/Qt/5.5/mingw492_32/bin/libgcc_s_dw2-1.dll`, `~/Qt/5.5/mingw492_32/bin/libstdc++-6.dll`, `~/Qt/5.5/mingw492_32/bin/libwinpthread-1.dll`
 
