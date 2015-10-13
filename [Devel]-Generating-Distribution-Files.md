@@ -1,11 +1,11 @@
 ## How to generate a Mac DMG
 
 - Compile VChar64 in RELEASE mode
-- run `macdeployqt vchar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"`
+- run `macdeployqt vchar64.app -dmg -codesign=identity`
 
 Example:
 ```
-$ macdeployqt release/vchar64.app -dmg
+$ macdeployqt vchar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"
 ```
 
 ## How to generate a Windows Zip file
