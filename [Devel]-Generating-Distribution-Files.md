@@ -19,6 +19,22 @@ $ cd bin/
 $ macdeployqt VChar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"
 ```
 
+The generated .dmg won't have the examples, but will have the Qt libraries, so in order to have the examples you need to:
+```
+$ rm *.dmg
+$ cp -R ../../examples .
+```
+
+And then generate the DMG:
+
+1. Make a folder with the files your DMG will contain.
+2. Open Disk Utility (It's in /Applications/Utilities/ )
+3. Go to File > New > New Image from Folder ( Cmd + Shift + N )
+4. Choose the folder containing you files.
+5. Make sure "Compressed" is checked, then set where you want to save the created DMG.
+
+
+
 ## How to generate a Windows Zip file
 
 After generating a release build do:
