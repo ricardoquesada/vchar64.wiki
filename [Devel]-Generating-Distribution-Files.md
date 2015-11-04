@@ -34,19 +34,21 @@ And then generate the DMG of the vchar64-0.0.8 folder manually using [Disk Utili
 
 After generating a release build do:
 
-- run `windeployqt release/vchar64.exe --no-translations --no-quick-import`
+- run `windeployqt release/vchar64.exe --no-quick-import`
 - copy `~/Qt/5.5/mingw492_32/bin/libgcc_s_dw2-1.dll`, `~/Qt/5.5/mingw492_32/bin/libstdc++-6.dll`, `~/Qt/5.5/mingw492_32/bin/libwinpthread-1.dll`
 
 Example:
 ```
-$ windeployqt.exe release/vchar64.exe --no-translations --no-quick-import
-$ cd release/
-$ rm -rf *.cpp
-$ rm -rf *.o
+$ mkdir vchar64-0.0.8
+$ cd vchar64-0.0.8
+$ mv ../vchar64.exe .
+$ mv ../translations . 
+$ windeployqt.exe vchar64.exe --no-quick-import
 $ cp /c/Qt/5.5/mingw492_32/bin/libgcc_s_dw2-1.dll .
 $ cp /c/Qt/5.5/mingw492_32/bin/libwinpthread-1.dll .
 $ cp /c/Qt/5.5/mingw492_32/bin/libstdc++-6.dll .
 $ cd ..
-$ mv release vchar64-0.0.7
-$ zip -r vchar64-0.0.7.zip vchar64-0.0.7
+$ zip -r vchar64-0.0.8.zip vchar64-0.0.8
 ```
+
+Use `--no-translations` in `windeployqt` to avoid adding translation files
