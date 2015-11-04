@@ -4,7 +4,7 @@
 $ mkdir build
 $ cd build
 $ qmake ..
-$ make -j8 release
+$ make -j8
 ```
 
 ## How to generate a Mac DMG
