@@ -51,4 +51,4 @@ $ cd ..
 $ zip -r vchar64-0.0.8.zip vchar64-0.0.8
 ```
 
-Use `--no-translations` in `windeployqt` to avoid adding translation files
+Optional: Use `--no-translations` in `windeployqt` to avoid adding translation files
