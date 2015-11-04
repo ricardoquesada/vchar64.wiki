@@ -15,7 +15,8 @@ After generating a release build do:
 
 Example:
 ```
-$ macdeployqt vchar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"
+$ cd bin/
+$ macdeployqt VChar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"
 ```
 
 ## How to generate a Windows Zip file
