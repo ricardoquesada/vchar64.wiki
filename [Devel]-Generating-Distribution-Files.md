@@ -23,6 +23,8 @@ The generated .dmg won't have the examples, but will have the Qt libraries, so i
 ```
 $ rm *.dmg
 $ cp -R ../../examples .
+$ cd ..
+$ mv bin vchar64-0.0.8
 ```
 
 And then generate the DMG:
