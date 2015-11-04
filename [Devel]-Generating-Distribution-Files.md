@@ -27,7 +27,7 @@ $ cd ..
 $ mv bin vchar64-0.0.8
 ```
 
-And then generate the DMG manually using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
+And then generate the DMG of the vchar64-0.0.8 folder manually using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
 
 
 ## How to generate a Windows Zip file
