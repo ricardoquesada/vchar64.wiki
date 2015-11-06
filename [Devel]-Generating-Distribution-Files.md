@@ -11,17 +11,16 @@ $ make -j8
 
 After generating a release build do:
 
-- run `macdeployqt vchar64.app -dmg -codesign=identity`
+- run `macdeployqt vchar64.app -codesign=identity`
 
 Example:
 ```
 $ cd bin/
-$ macdeployqt VChar64.app -dmg -codesign="Mac Developer: Ricardo Quesada"
+$ macdeployqt VChar64.app -codesign="Mac Developer: Ricardo Quesada"
 ```
 
-The generated .dmg won't have the examples, but will have the Qt libraries, so in order to have the examples you need to:
+Now generate a .dmg including the missing examples
 ```
-$ rm *.dmg
 $ cp -R ../../examples .
 $ cd ..
 $ mv bin vchar64-0.0.8
