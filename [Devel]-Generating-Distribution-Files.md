@@ -33,7 +33,7 @@ And then generate the DMG of the vchar64-0.0.8 folder manually using [Disk Utili
 
 After generating a release build do:
 
-- run `windeployqt release/vchar64.exe --no-quick-import`
+- run `windeployqt vchar64.exe --no-quick-import`
 - copy `~/Qt/5.5/mingw492_32/bin/libgcc_s_dw2-1.dll`, `~/Qt/5.5/mingw492_32/bin/libstdc++-6.dll`, `~/Qt/5.5/mingw492_32/bin/libwinpthread-1.dll`
 
 Example:
