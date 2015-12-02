@@ -1,3 +1,20 @@
+
+## Update translations
+
+```
+$ cd vchar64
+$ lupdate src -ts translations/vchar64_es.ts
+$ open translations/vchar64_es.ts
+```
+The commit and push the changes
+
+## Tag it
+```
+$ cd vchar64
+$ git tag -a 0.0.9
+$ git push --tags
+```
+
 ## How generate a release build
 
 ```
@@ -7,13 +24,6 @@ $ qmake ..
 $ make -j8
 ```
 
-## Update translations
-
-```
-$ cd vchar64
-$ lupdate src -ts translations/vchar64_es.ts
-$ open translations/vchar64_es.ts
-```
 
 ## How to generate a Mac DMG
 
