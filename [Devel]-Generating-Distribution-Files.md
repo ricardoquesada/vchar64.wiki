@@ -7,6 +7,14 @@ $ qmake ..
 $ make -j8
 ```
 
+## Update translations
+
+```
+$ cd vchar64
+$ lupdate src -ts translations/vchar64_es.ts
+$ open translations/vchar64_es.ts
+```
+
 ## How to generate a Mac DMG
 
 After generating a release build do:
