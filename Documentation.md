@@ -1,3 +1,4 @@
+VChar64 is an character / tile editor for the Commodore 64 / 128. But it runs on Mac, Windows and Linux.
 
 # Keyboard Shortcuts
 
