@@ -40,14 +40,18 @@ If there is a keyboard shortcut that is missing, let me know!
 
 ### Color manipulation
 
+* `Ctrl + 1`: Select background color ($d021)
+* `Ctrl + 2`: Select foreground color (Color RAM)
+* `Ctrl + 3`: Select multicolor color #1 ($d022)
+* `Ctrl + 4`: Select background color #2 ($d023)
 * `Ctrl + m`: Toggle multicolor mode
 
 # Tile edit window
 
-* `0`: Paint with background color
-* `1`: Paint with foreground color
-* `2`: Paint with multicolor #0 color (if multicolor is enabled)
-* `3`: Paint with multicolor #1 color (if multicolor is enabled)
+* `1`: Paint with background color ($d021)
+* `2`: Paint with foreground color (Color RAM)
+* `3`: Paint with multicolor #1 color (if multicolor is enabled) ($d022)
+* `4`: Paint with multicolor #2 color (if multicolor is enabled) ($d023)
 * `space`: Cycle with current color. If current color is Background, then Foreground. If it is Foreground, then use Multicolor #0, etc...
 * Cursors: Move cursor
 
