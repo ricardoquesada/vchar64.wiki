@@ -41,3 +41,33 @@ If there is a keyboard shortcut that is missing, let me know!
 ### Color manipulation
 
 * `Ctrl + m`: Toggle multicolor mode
+
+# Tile edit window
+
+* `0`: Paint with background color
+* `1`: Paint with foreground color
+* `2`: Paint with multicolor #0 color (if multicolor is enabled)
+* `3`: Paint with multicolor #1 color (if multicolor is enabled)
+* `space`: Cycle with current color. If current color is Background, then Foreground. If it is Foreground, then use Multicolor #0, etc...
+* Cursors: Move cursor
+
+# Charset window
+
+* Cursors: Move cursor
+* Cursors + `Shift`: Select region
+
+# Tileset window
+
+* Cursors: Move cursor
+* Cursors + `Shift`: Select region
+
+# Map window
+
+* Cursors: Move cursor
+* Cursors + `Shift`: Select region
+* `Alt` + tile_number: Paint tile_number in cursor. Also move cursor one to the right. eg: `Alt + 192` will use tile 192 to paint the current position in the map.
+* Alphanumeric: paint map tile with alphanumeric value. Also move cursor one to the right. eg: If 'A' is pressed, the ASCII value of `A` (65) is converted to screen code (1) and tile_number 1 will be used. If using the default charset, it will paint an `A`.
+* `space`:
+    * If `Select mode` is selected, behaves as previos item
+    * If `Flood Fill mode` is selected, it fills the map with the selected tile
+    * If `Paint mode` is selected, it paints the current map tile with the selected tile
