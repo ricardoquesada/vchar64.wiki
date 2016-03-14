@@ -69,8 +69,10 @@ If there is a keyboard shortcut that is missing, let me know!
 
 * Cursors: Move cursor
 * Cursors + `Shift`: Select region
-* `Alt` + tile_number: Paint tile_number in cursor. Also move cursor one to the right. eg: `Alt + 192` will use tile 192 to paint the current position in the map.
-* Alphanumeric: paint map tile with alphanumeric value. Also move cursor one to the right. eg: If 'A' is pressed, the ASCII value of `A` (65) is converted to screen code (1) and tile_number 1 will be used. If using the default charset, it will paint an `A`.
+* `Alt` + tile_number: Paint tile_number in cursor. Also move cursor one to the right.
+    * eg: `Alt + 192` will use tile 192 to paint the current position in the map.
+* Alphanumeric: paint map tile with alphanumeric value. Also move cursor one to the right.
+    * eg: If 'A' is pressed, the ASCII value of `A` (65) is converted to screen code (1) and tile_number 1 will be used. If using the default charset, it will paint an `A`.
 * `space`:
     * If `Select mode` is selected, behaves as previos item
     * If `Flood Fill mode` is selected, it fills the map with the selected tile
