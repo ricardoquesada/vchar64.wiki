@@ -2,8 +2,8 @@ VChar64 is an character / tile editor for the Commodore 64 / 128. But it runs on
 
 # Keyboard Shortcuts
 
-VChar64 was designed to be used with the keyboard. Everything can be done with the mouse as well, but they it was designed for the keyboard.
-If there is a keyboard shortcut that is missing, let me know!
+VChar64 was designed to be used with the keyboard, although everything can be done with the mouse as well.
+If there is a keyboard shortcut that is missing, [let me know](https://github.com/ricardoquesada/vchar64/issues)!
 
 ## Global shortcuts
 
