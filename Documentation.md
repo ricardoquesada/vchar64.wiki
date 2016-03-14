@@ -41,21 +41,25 @@ If there is a keyboard shortcut that is missing, [let me know](https://github.co
 
 ### Color manipulation
 
-* `Ctrl + 1`: Select background color ($d021)
+* `Ctrl + 1`: Select background color (`$d021`)
 * `Ctrl + 2`: Select foreground color (Color RAM)
-* `Ctrl + 3`: Select multicolor color #1 ($d022)
-* `Ctrl + 4`: Select background color #2 ($d023)
+* `Ctrl + 3`: Select multicolor color #1 (`$d022`)
+* `Ctrl + 4`: Select background color #2 (`$d023`)
 * `Ctrl + m`: Toggle multicolor mode
 
 # Tile edit window
 
 ![Tile editor](https://lh3.googleusercontent.com/-oh8Gc_6p2WI/Vuc5DpaUKBI/AAAAAAABdkE/NV8gx7m2h1Q43ZVmXCgHx1kirPoYq9lzQCCo/s800-Ic42/tile_edit.png)
 
-* `1`: Paint with background color ($d021)
+* `1`: Paint with background color (`$d021`)
 * `2`: Paint with foreground color (Color RAM)
-* `3`: Paint with multicolor #1 color (if multicolor is enabled) ($d022)
-* `4`: Paint with multicolor #2 color (if multicolor is enabled) ($d023)
-* `space`: Cycle with current color. If current color is Background, then Foreground. If it is Foreground, then use Multicolor #0, etc...
+* `3`: Paint with multicolor #1 color (if multicolor is enabled) (`$d022`)
+* `4`: Paint with multicolor #2 color (if multicolor is enabled) (`$d023`)
+* `space`: Cycle with current color. If current color is...:
+    * Background, then use Foreground
+    * Foreground, then use Multicolor #1 (or Background is multicolor is disabled)
+    * Multicolor #1, then use Multicolor #2
+    * Multicolor #2, then use Background
 * Cursors: Move cursor
 
 # Charset window
