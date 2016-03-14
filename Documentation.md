@@ -48,7 +48,7 @@ If there is a keyboard shortcut that is missing, let me know!
 
 # Tile edit window
 
-![https://lh3.googleusercontent.com/-oh8Gc_6p2WI/Vuc5DpaUKBI/AAAAAAABdkE/NV8gx7m2h1Q43ZVmXCgHx1kirPoYq9lzQCCo/s800-Ic42/tile_edit.png]
+![Tile editor](https://lh3.googleusercontent.com/-oh8Gc_6p2WI/Vuc5DpaUKBI/AAAAAAABdkE/NV8gx7m2h1Q43ZVmXCgHx1kirPoYq9lzQCCo/s800-Ic42/tile_edit.png)
 
 * `1`: Paint with background color ($d021)
 * `2`: Paint with foreground color (Color RAM)
@@ -59,21 +59,22 @@ If there is a keyboard shortcut that is missing, let me know!
 
 # Charset window
 
-![https://lh3.googleusercontent.com/-Pz9477sXwzs/Vuc5DhEOX5I/AAAAAAABdj8/gTIkrNGU6ooFjbqZ3yctKwEsPi_3sHMMgCCo/s800-Ic42/charset.png]
+![Charset](https://lh3.googleusercontent.com/-Pz9477sXwzs/Vuc5DhEOX5I/AAAAAAABdj8/gTIkrNGU6ooFjbqZ3yctKwEsPi_3sHMMgCCo/s800-Ic42/charset.png)
 
 * Cursors: Move cursor
 * Cursors + `Shift`: Select region
 
 # Tileset window
 
-![https://lh3.googleusercontent.com/-1MWmYaagkFU/Vuc5D3_8ZEI/AAAAAAABdkI/Z7WpXi0sTSs-Wtg9No9oGzkILn_Kox91gCCo/s800-Ic42/tileset.png]
+![Tileset](https://lh3.googleusercontent.com/-1MWmYaagkFU/Vuc5D3_8ZEI/AAAAAAABdkI/Z7WpXi0sTSs-Wtg9No9oGzkILn_Kox91gCCo/s800-Ic42/tileset.png)
 
 * Cursors: Move cursor
 * Cursors + `Shift`: Select region
 
 # Map window
 
-![https://lh3.googleusercontent.com/-rTWjJLSUYac/Vuc5DnbBqfI/AAAAAAABdkA/ldycix64ykMw304rsrI2hRzqUq-e5rHPwCCo/s800-Ic42/map_edit.png]
+![Map editor](https://lh3.googleusercontent.com/-rTWjJLSUYac/Vuc5DnbBqfI/AAAAAAABdkA/ldycix64ykMw304rsrI2hRzqUq-e5rHPwCCo/s800-Ic42/map_edit.png)
+
 * Cursors: Move cursor
 * Cursors + `Shift`: Select region
 * `Alt` + tile_number: Paint tile_number in cursor. Also move cursor one to the right.
