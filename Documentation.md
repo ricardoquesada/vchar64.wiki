@@ -1,4 +1,3 @@
-# VChar64 Documentation
 
 # Keyboard Shortcuts
 
