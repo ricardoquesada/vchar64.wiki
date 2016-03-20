@@ -55,11 +55,11 @@ If there is a keyboard shortcut that is missing, [let me know](https://github.co
 * `2`: Paint with foreground color (Color RAM)
 * `3`: Paint with multicolor #1 color (if multicolor is enabled) (`$d022`)
 * `4`: Paint with multicolor #2 color (if multicolor is enabled) (`$d023`)
-* `space`: Cycle with current color. If current color is...:
-    * Background, then use Foreground
-    * Foreground, then use Multicolor #1 (or Background is multicolor is disabled)
-    * Multicolor #1, then use Multicolor #2
-    * Multicolor #2, then use Background
+* `space`: Cycle current color. If current color is...:
+    * Background, then paint using Foreground
+    * Foreground, then paint using Multicolor #1 (or Background if multicolor is disabled)
+    * Multicolor #1, then paint using Multicolor #2
+    * Multicolor #2, then paint using Background
 * Cursors: Move cursor
 
 # Charset window
