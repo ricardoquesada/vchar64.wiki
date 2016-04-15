@@ -29,12 +29,12 @@ $ make -j8
 
 After generating a release build do:
 
-- run `macdeployqt vchar64.app -codesign=identity`
+- run `macdeployqt vchar64.app -codesign=identity -appstore-compliant`
 
 Example:
 ```
 $ cd bin/
-$ macdeployqt VChar64.app -codesign="Mac Developer: Ricardo Quesada"
+$ macdeployqt VChar64.app -codesign="Mac Developer: Ricardo Quesada" -appstore-compliant
 ```
 
 Now generate a .dmg including the missing examples
