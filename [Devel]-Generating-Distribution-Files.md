@@ -37,6 +37,14 @@ $ cd bin/
 $ macdeployqt VChar64.app -codesign="Mac Developer: Ricardo Quesada" -appstore-compliant
 ```
 
+Alternatively, you can run `codesign` manually (in case macdeployqt crashes... which happens):
+Example:
+```
+$ cd bin/
+$ macdeployqt VChar64.app -appstore-compliant
+$ codesign -s "Mac Developer: Ricardo Quesada" -v --deep VChar64.app
+```
+
 Now generate a .dmg including the missing examples
 ```
 $ cp -R ../../examples .
