@@ -71,9 +71,9 @@ $ mv ../vchar64.exe .
 $ mv ../translations . 
 $ windeployqt.exe vchar64.exe --no-quick-import
 $ cp -R ../../examples .
-$ cp /c/Qt/5.7/mingw530_32/bin/libgcc_s_dw2-1.dll .
-$ cp /c/Qt/5.7/mingw530_32/bin/libwinpthread-1.dll .
-$ cp /c/Qt/5.7/mingw530_32/bin/libstdc++-6.dll .
+$ cp /c/Qt/5.7/mingw53_32/bin/libgcc_s_dw2-1.dll .
+$ cp /c/Qt/5.7/mingw53_32/bin/libwinpthread-1.dll .
+$ cp /c/Qt/5.7/mingw53_32/bin/libstdc++-6.dll .
 $ cd ..
 $ zip -r vchar64-0.0.8.zip vchar64-0.0.8
 ```
