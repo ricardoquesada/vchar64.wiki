@@ -11,7 +11,7 @@ The commit and push the changes
 ## Tag it
 ```
 $ cd vchar64
-$ git tag -a 0.0.9
+$ git tag -a 0.2.0
 $ git push --tags
 ```
 
@@ -49,10 +49,10 @@ Now generate a .dmg including the missing examples
 ```
 $ cp -R ../../examples .
 $ cd ..
-$ mv bin vchar64-0.0.8
+$ mv bin vchar64-0.2.0
 ```
 
-And then generate the DMG of the vchar64-0.0.8 folder manually using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
+And then generate the DMG of the vchar64-0.2.0 folder manually using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
 
 Optional: Use `-dmg` in `macdeployqt` to autogenerate the .dmg, but it won't have the examples
 
@@ -65,8 +65,8 @@ After generating a release build do:
 
 Example:
 ```
-$ mkdir vchar64-0.0.8
-$ cd vchar64-0.0.8
+$ mkdir vchar64-0.2.0
+$ cd vchar64-0.2.0
 $ mv ../vchar64.exe .
 $ mv ../translations . 
 $ windeployqt.exe vchar64.exe --no-quick-import
@@ -75,7 +75,7 @@ $ cp /c/Qt/5.7/mingw53_32/bin/libgcc_s_dw2-1.dll .
 $ cp /c/Qt/5.7/mingw53_32/bin/libwinpthread-1.dll .
 $ cp /c/Qt/5.7/mingw53_32/bin/libstdc++-6.dll .
 $ cd ..
-$ zip -r vchar64-0.0.8.zip vchar64-0.0.8
+$ zip -r vchar64-0.2.0.zip vchar64-0.2.0
 ```
 
 Optional: Use `--no-translations` in `windeployqt` to avoid adding translation files
