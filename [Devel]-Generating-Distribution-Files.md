@@ -60,10 +60,6 @@ Optional: Use `-dmg` in `macdeployqt` to autogenerate the .dmg, but it won't hav
 
 After generating a release build do:
 
-- run `windeployqt vchar64.exe --no-quick-import`
-- copy `~/Qt/5.5/mingw492_32/bin/libgcc_s_dw2-1.dll`, `~/Qt/5.5/mingw492_32/bin/libstdc++-6.dll`, `~/Qt/5.5/mingw492_32/bin/libwinpthread-1.dll`
-
-Example:
 ```
 $ mkdir vchar64-0.2.0
 $ cd vchar64-0.2.0
@@ -74,6 +70,8 @@ $ cp -R ../../examples .
 $ cp /c/Qt/5.7/mingw53_32/bin/libgcc_s_dw2-1.dll .
 $ cp /c/Qt/5.7/mingw53_32/bin/libwinpthread-1.dll .
 $ cp /c/Qt/5.7/mingw53_32/bin/libstdc++-6.dll .
+$ cp /c/OpenSSL-Win32/libeay32.dll .
+$  cp /c/OpenSSL-Win32/bin/ssleay32.dll .
 $ cd ..
 $ zip -r vchar64-0.2.0.zip vchar64-0.2.0
 ```
