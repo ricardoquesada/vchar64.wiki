@@ -52,7 +52,12 @@ $ cd ..
 $ mv bin vchar64-0.2.0
 ```
 
-And then generate the DMG of the vchar64-0.2.0 folder manually using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
+And then generate the DMG of the vchar64-0.2.0 folder using:
+```
+$ hdiutil create -fs HFS+ -srcfolder vchar64-0.2.3 -volname "VChar64 0.2.3" "vchar64-0.2.3.mac.dmg"
+```
+
+or by using [Disk Utility](http://stackoverflow.com/questions/367751/creating-a-dmg)
 
 Optional: Use `-dmg` in `macdeployqt` to autogenerate the .dmg, but it won't have the examples
 
