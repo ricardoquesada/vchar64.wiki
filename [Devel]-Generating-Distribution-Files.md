@@ -4,7 +4,7 @@
 ```
 $ cd vchar64
 $ lupdate src -ts translations/vchar64_es.ts
-$ open translations/vchar64_es.ts
+$ linguist translations/vchar64_es.ts
 ```
 The commit and push the changes
 
